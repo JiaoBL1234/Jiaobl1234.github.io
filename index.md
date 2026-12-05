@@ -4,9 +4,9 @@ layout: homepage
 
 ## About Me
 
-I am a postdoctoral researcher at City University of Hong Kong, working with Prof. Dapeng Oliver Wu. I received my Ph.D. degree in Computer Science and Technology from Northwestern Polytechnical University in December 2024, supervised by Prof. Peng Wang and Assoc. Prof. Lingqiao Liu from the University of Adelaide.
+I am a postdoctoral researcher at City University of Hong Kong, working with Prof. Dapeng Oliver Wu. I received my Ph.D. degree in Computer Science and Technology from Northwestern Polytechnical University in December 2024, supervised by Prof. Peng Wang and Prof. Lingqiao Liu from the University of Adelaide.
 
-From November 2021 to December 2023, I was a visiting Ph.D. student at Nanyang Technological University, Singapore, supervised by Assoc. Prof. Guosheng Lin. I also conducted research at SenseTime, focusing on multimodal large language models.
+From November 2021 to December 2023, I was a visiting Ph.D. student at Nanyang Technological University, Singapore, supervised by Prof. Guosheng Lin. I also conducted research at SenseTime, focusing on multimodal large language models.
 
 My research focuses on computer vision and embodied intelligence, with particular interests in visual recognition, multimodal learning, and generalizable intelligent systems.
 
