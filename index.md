@@ -22,12 +22,12 @@ My research focuses on computer vision and embodied intelligence, with particula
 - **Northwestern Polytechnical University**, China
   - Ph.D. in Computer Science and Technology
   - Sep. 2018 – Dec. 2024
-  - Supervisors: Prof. Peng Wang and Assoc. Prof. Lingqiao Liu (The University of Adelaide)
+  - Supervisors: Prof. Peng Wang and Prof. Lingqiao Liu (The University of Adelaide)
 
 - **Nanyang Technological University**, Singapore
   - Visiting Ph.D. Student
   - Nov. 2021 – Dec. 2023
-  - Supervisor: Assoc. Prof. Guosheng Lin
+  - Supervisor: Prof. Guosheng Lin
 
 - **Northwestern Polytechnical University**, China
   - B.S. in Electronic Commerce
@@ -46,8 +46,9 @@ My research focuses on computer vision and embodied intelligence, with particula
   - Supervisor: Feng Zhu
 
 ## News
-
-- **[Dec. 2025]** Our paper on cloth-changing person re-identification was accepted by IEEE Transactions on Information Forensics and Security (TIFS).
+- **[2026]** Our paper was accepted by NN.
+- **[2026]** Our paper was accepted by KBS.
+- **[2026]** Our paper was accepted by IEEE Transactions on Information Forensics and Security (TIFS).
 
 {% include_relative _includes/my_publications.md %}
 
