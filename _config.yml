@@ -1,29 +1,29 @@
 # Basic Information
-title: Your Name
-position: Ph.D. Student
-affiliation: Your Affiliation
-affiliation_link: https://www.example.edu/
-email: yourname (at) example.edu
+title: Bingliang Jiao
+position: Postdoctoral Researcher
+affiliation: City University of Hong Kong
+affiliation_link: https://www.cityu.edu.hk/
+email: bingjiao@um.cityu.edu.hk
 
 # Search Engine Optimization (SEO)
 # The following information is used to improve the website traffic from search engines, e.g., Google.
-keywords: minimal light
-description: The Minimal Light is a simple and elegant Jekyll theme for an academic personal homepage.
-canonical: https://minimal-light-theme.yliu.me/
+keywords: Embodied Agents, Object Recognition, Multi-modal Retrieval, Generalization Learning
+description: My research interests include embodied agents, object recognition, multi-modal retrieval, and generalization learning.
+canonical: https://bingliangjiao.github.io/
 
 # Links
 # If you don't need one of them, you may delete the corresponding line.
-google_scholar: https://scholar.google.com/
+google_scholar: https://scholar.google.com/citations?user=a-RAVckAAAAJ&hl=zh-CN
 cv_link: assets/files/curriculum_vitae.pdf
-github_link: https://github.com/
-linkedin: https://www.linkedin.com/
-twitter: https://twitter.com/
+github_link: https://github.com/JiaoBL1234
+linkedin: https://www.linkedin.com/in/%E7%82%B3%E4%BA%AE-%E7%9F%AB-a52480285/
+
 
 # Images (e.g., your profile picture and your website's favicon)
 # "favicon" and "favicon_dark" are used for the light and dark modes, respectively.
 avatar: ./assets/img/avatar.png
-favicon: ./assets/img/favicon.png
-favicon_dark: ./assets/img/favicon-dark.png
+# favicon: ./assets/img/favicon.png
+# favicon_dark: ./assets/img/favicon-dark.png
 
 # Footnote
 # You may use this option to disable the footnote, "Powered by Jekyll and Minimal Light theme."

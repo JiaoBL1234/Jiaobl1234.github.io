@@ -1,16 +1,22 @@
-## Service
 
-<h4 style="margin:0 10px 0;">Conference Reviewers</h4>
+## Academic Services
 
-<ul style="margin:0 0 5px;">
-  <li><a href="http://cvpr2023.thecvf.com/"><autocolor>IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) 2021-2023</autocolor></a></li>
-  <li><a href="http://iccv2021.thecvf.com/"><autocolor>IEEE/CVF International Conference on Computer Vision (ICCV) 2021</autocolor></a></li>
-  <li><a href="https://eccv2022.ecva.net/"><autocolor>European Conference on Computer Vision (ECCV) 2022</autocolor></a></li>
-</ul>
+### Conference Reviewer / Committee Member
 
-<h4 style="margin:0 10px 0;">Journal Reviewers</h4>
+- IEEE/CVF Conference on Computer Vision and Pattern Recognition (**CVPR**), 2024–Present
+- ACM International Conference on Multimedia (**ACM MM**), 2024–Present
+- AAAI Conference on Artificial Intelligence (**AAAI**), 2025–Present
+- European Conference on Computer Vision (**ECCV**), 2026
+- ACM International Conference on Multimedia Retrieval (**ICMR**), 2024–2025
+- British Machine Vision Conference (**BMVC**), 2023
+- Asian Conference on Computer Vision (**ACCV**), 2022
 
-<ul style="margin:0 0 20px;">
-  <li><a href="https://www.computer.org/csdl/journal/tp"><autocolor>IEEE Transactions on Pattern Analysis and Machine Intelligence (TPAMI)</autocolor></a></li>
-  <li><a href="https://www.springer.com/journal/11263"><autocolor>International Journal of Computer Vision (IJCV)</autocolor></a></li>
-</ul>
+### Journal Reviewer
+
+- IEEE Transactions on Pattern Analysis and Machine Intelligence (**TPAMI**)
+- IEEE Transactions on Image Processing (**TIP**)
+- IEEE Transactions on Information Forensics and Security (**TIFS**)
+- IEEE Transactions on Multimedia (**TMM**)
+- IEEE Transactions on Circuits and Systems for Video Technology (**TCSVT**)
+- IEEE Transactions on Emerging Topics in Computational Intelligence (**TETCI**)
+- Pattern Recognition (**PR**)
